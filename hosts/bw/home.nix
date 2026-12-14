@@ -83,6 +83,7 @@
     deskflow
     pkgs-unstable.libreoffice
     evince # pdf viewer
+    pkgs-unstable.spotify
 
     # man page
     #man-pages

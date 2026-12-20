@@ -43,7 +43,7 @@ in
     HandlePowerKeyLongPress = "poweroff";
   };
   # like macOS standby: suspend first, hibernate after this long
-  systemd.sleep.settings.Sleep.HibernateDelaySec = "3h";
+  systemd.sleep.settings.Sleep.HibernateDelaySec = "30m";
 
   # --- power saving ------------------------------------------------------------
   # switches by itself when the charger is plugged / unplugged
@@ -52,7 +52,7 @@ in
     settings = {
       CPU_SCALING_GOVERNOR_ON_AC = "powersave"; # intel_pstate: speed is decided by EPP
       CPU_SCALING_GOVERNOR_ON_BAT = "powersave";
-      CPU_ENERGY_PERF_POLICY_ON_AC = "balance_performance";
+      CPU_ENERGY_PERF_POLICY_ON_AC = "balance_power";
       CPU_ENERGY_PERF_POLICY_ON_BAT = "balance_power";
 
       # deep idle: let PCIe links, USB, Wi-Fi and the audio codec sleep on battery

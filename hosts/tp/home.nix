@@ -77,6 +77,7 @@
     # libreoffice
     evince # pdf viewer
     pkgs-unstable.libreoffice
+    pkgs-unstable.obsidian
     localsend
 
     # man page

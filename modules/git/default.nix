@@ -28,6 +28,19 @@ in {
         quotepath = false;
       };
 
+      init = {
+      	defaultBranch = "master";
+	defaultObjectFormat = "sha256";
+      };
+
+      pull.rebase = true;
+
+      rebase = {
+        autoSquash = true;
+        autoStash = true;
+        updateRefs = true;
+      };
+
       commit = { template = "~/.gitmessage.txt"; };
 
     };
